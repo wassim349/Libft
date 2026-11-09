@@ -6,11 +6,12 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 17:27:04 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/09 14:12:30 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/09 16:59:44 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 /*#include <stddef.h>*/
+#include <stddef.h>
 
 void	ft_bzero(void *s, size_t n)
 {
