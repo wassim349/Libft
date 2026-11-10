@@ -6,7 +6,7 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:58:26 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/09 14:12:28 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/10 15:53:51 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,13 +16,13 @@
 
 void	*ft_calloc(size_t nmemb, size_t size)
 {
-	void *ptr;
+	void	*ptr;
 
 	if (nmemb != 0 && size > SIZE_MAX / nmemb)
 		return (0);
 	ptr = malloc(nmemb * size);
 	if (!ptr)
 		return (0);
-	ft_bzero(ptr, nmemb *size);
+	ft_bzero (ptr, nmemb * size);
 	return (ptr);
 }

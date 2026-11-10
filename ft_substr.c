@@ -6,14 +6,14 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 14:12:45 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/09 19:07:02 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/10 15:51:06 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdlib.h>
 #include "libft.h"
 
-char *ft_substr(char const *s, unsigned int start, size_t len)
+char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
 	char	*ptr;
 	size_t	s_len;

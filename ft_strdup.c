@@ -6,21 +6,14 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:43:02 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/03 11:44:49 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/10 18:35:38 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdlib.h>
+#include "libft.h"
 
-int	ft_strlen(char *str)
-{
-	int	i;
-
-	i = 0;
-	while (str[i])
-		i++;
-	return (i);
-}
+size_t	ft_strlen(const char *str);
 
 char	*ft_strdup(char *src)
 {

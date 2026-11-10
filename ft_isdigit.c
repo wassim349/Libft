@@ -6,17 +6,17 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 10:35:16 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/04 11:42:29 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/10 16:27:09 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	ft_isdigit(char *str)
+int	ft_isdigit(int c)
 {
-	if ((c >= 0 && c <= 47) || (c >= 58 && c <= 127))
-		return (0);
-	}
-	return (1);
+	if (c >= 48 && c <= 57)
+		return (1);
+	return (0);
 }
+
 /*int   main()
 {
         char    str[] = "";

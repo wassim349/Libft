@@ -6,18 +6,17 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 10:29:03 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/04 11:42:03 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/10 16:25:51 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 int	ft_isalpha(int c)
 {
-	if ((c >= 0 && c <= 64) || (c >= 91 && c <= 96)
-		|| (c >= 123 && c <= 127))
-			return (0);
-	}
-	return (1);
+	if ((c >= 65 && c <= 90) || (c >= 97 && c <= 122))
+		return (1);
+	return (0);
 }
+
 /*int	main()
 {
 	char	str[] = "fHGvddHV6Y";

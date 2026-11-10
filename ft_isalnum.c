@@ -6,20 +6,20 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 10:41:34 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/04 10:44:54 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/10 16:28:17 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int ft_isalnum(int c)
+int	ft_isalnum(int c)
 {
-	if ((c >= 0 && c <= 47) || (c >= 58  && c <= 64) 
-	|| (c >= 91 && c <= 96) || (c >= 123 && c <= 127))
-		return (0);
-	return (1);
+	if ((c >= 65 && c <= 90) || (c >= 97 && c <= 122) || (c >= 48 && c <= 57))
+		return (1);
+	return (0);
 }
-int	main()
+
+/*int	main()
 {
 	int c = 2;
 	__builtin_printf("%d", ft_isalnum(c));
 	return (0);
-}
+}*/

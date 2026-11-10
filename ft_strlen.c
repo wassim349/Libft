@@ -6,16 +6,18 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 10:57:40 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/09 15:54:26 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/10 15:48:46 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-size_t ft_strlen(const char *str)
-{
-    size_t i;
+#include <stddef.h>
 
-    i = 0;
-    while (str[i])
-        i++;
-    return(i);
+size_t	ft_strlen(const char *str)
+{
+	size_t	i;
+
+	i = 0;
+	while (str[i])
+		i++;
+	return (i);
 }

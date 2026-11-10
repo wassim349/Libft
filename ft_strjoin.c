@@ -6,21 +6,21 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 15:22:51 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/09 17:37:15 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/10 18:39:42 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdlib.h>
 #include "libft.h"
 
-char *ft_strjoin(char const *s1, char const *s2)
+char	*ft_strjoin(char const *s1, char const *s2)
 {
 	char	*ptr;
 	size_t	len1;
 	size_t	len2;
 
 	if (!s1 || !s2)
-		retrun (NULL);
+		return (NULL);
 	len1 = ft_strlen(s1);
 	len2 = ft_strlen(s2);
 	ptr = malloc(len1 + len2 + 1);
