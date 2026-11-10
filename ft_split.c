@@ -48,6 +48,7 @@ char **ft_split(char const *s, char c)
 	size_t	i;
 	size_t	j;
 	char	*tab;
+
 	if (!s)
 		return (NULL);
 	tab = malloc(sizeof(char *) * (count_words(s, c) +1));
@@ -57,6 +58,22 @@ char **ft_split(char const *s, char c)
 	j = 0;
 	while (s[i])
 	{
-
+		if (s[i] != c)
+		{
+			size_t start = i;
+			while (s[i] && s[i] != c)
+				i++;
+			tab[j] = ft_substr(s, start, i - start);
+			if (!tab[j])
+			{
+				free_all(tab, j);
+				return (NULL);
+			}
+			j++;
+		}
+		else
+			i++;
 	}
+	tab[j] = NULL;
+	return (tab);
 }
