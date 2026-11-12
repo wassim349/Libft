@@ -20,7 +20,7 @@
 typedef struct s_list
 {
 	void			*content;
-	struct s_list	*next;
+	struct s_list	*suite;
 }	t_list;
 
 int				ft_isalpha(int c);
