@@ -6,7 +6,7 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 18:15:19 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/09 19:05:30 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/12 14:37:46 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,6 @@ static void	free_all(char **tab, size_t nb)
 	size_t	i;
 
 	i = 0;
-
 	while (i < nb)
 	{
 		free(tab[i]);
@@ -27,14 +26,14 @@ static void	free_all(char **tab, size_t nb)
 	free (tab);
 }
 
-static size_t count_words(char const *str, char c)
+static size_t	count_words(char const *str, char c)
 {
 	size_t	i;
 	size_t	count;
 
 	i = 0;
 	count = 0;
-	while(str[i])
+	while (str[i])
 	{
 		if (str[i] != c && (i == 0 || str[i - 1] == c))
 			count++;
@@ -47,11 +46,11 @@ char **ft_split(char const *s, char c)
 {
 	size_t	i;
 	size_t	j;
-	char	*tab;
+	char	**tab;
 
 	if (!s)
 		return (NULL);
-	tab = malloc(sizeof(char *) * (count_words(s, c) +1));
+	*tab = malloc(sizeof(char *) * (count_words(s, c) +1));
 	if (!tab)
 		return (NULL);
 	i = 0;

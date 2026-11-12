@@ -6,11 +6,13 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:46:17 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/03 11:46:48 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/12 19:54:44 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-unsigned int	ft_strlcat(char *dest, char *src, unsigned int size)
+#include "libft.h"
+
+size_t	ft_strlcat(char *dst,const char *src, size_t size)
 {
 	unsigned int	i;
 	unsigned int	dest_len;
@@ -19,7 +21,7 @@ unsigned int	ft_strlcat(char *dest, char *src, unsigned int size)
 	i = 0;
 	dest_len = 0;
 	src_len = 0;
-	while (dest[dest_len] != '\0' && dest_len < size)
+	while (dst[dest_len] != '\0' && dest_len < size)
 	{
 		dest_len++;
 	}
@@ -31,12 +33,13 @@ unsigned int	ft_strlcat(char *dest, char *src, unsigned int size)
 		return (size + src_len);
 	while (src[i] != '\0' && (dest_len + i) < size - 1)
 	{
-		dest[dest_len + i] = src[i];
+		dst[dest_len + i] = src[i];
 		i++;
 	}
-	dest[dest_len + i] = '\0';
+	dst[dest_len + i] = '\0';
 	return (dest_len + src_len);
 }
+
 /*#include <stdio.h>
 #include <string.h>
 int     main()

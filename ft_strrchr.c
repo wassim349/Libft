@@ -6,7 +6,7 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:57:24 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/10 18:33:10 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/12 19:55:52 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,8 +23,9 @@ const char *ft_strrchr(const char *str, int s)
 			return(&str[i]);
 		i--;
 	}
+	if (s == '\0')
+		return (&str[i]);
 	return (0);
-	return(0);
 }
 
 /*#include <stdio.h>

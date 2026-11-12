@@ -6,11 +6,13 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:46:54 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/03 11:48:05 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/12 19:53:19 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-unsigned int	ft_strlcpy(char *dest, char *src, unsigned int size)
+#include "libft.h"
+
+size_t	ft_strlcpy(char *dst,const char *src, size_t size)
 {
 	unsigned int	i;
 	unsigned int	src_len;
@@ -27,10 +29,10 @@ unsigned int	ft_strlcpy(char *dest, char *src, unsigned int size)
 	i = 0;
 	while (src[i] != '\0' && i < (size - 1))
 	{
-		dest[i] = src[i];
+		dst[i] = src[i];
 		i++;
 	}
-	dest[i] = '\0';
+	dst[i] = '\0';
 	return (src_len);
 }
 /*#include <stdio.h>
@@ -44,6 +46,6 @@ int	main()
 /* copie au max size - 1
  * et tout le temps '\0'
 
- strlcpy renvoie la length total de la chaine auelle cree 
+ strlcpy renvoie la length total de la chaine auelle cree
  donc length src
  toujours '\0'(si size > 0)*/

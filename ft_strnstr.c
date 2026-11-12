@@ -6,41 +6,29 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:58:14 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/10 18:36:07 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/12 14:33:39 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stddef.h>
 #include "libft.h"
 
-int	ft_strncmp(char *s1, char *s2, unsigned int n);
+int	ft_strncmp(const char *s1, const char *s2, size_t n);
 
-unsigned int	length(char *to_find)
-{
-	unsigned int	i;
-
-	i = 0;
-	while (to_find[i] != '\0')
-	{
-		i++;
-	}
-	return (i);
-}
-
-char	*ft_strnstr(char *str, char *to_find, size_t len)
+char	*ft_strnstr(const char *big, const char *little, size_t len)
 {
 	unsigned int	i;
 	unsigned int	ltl;
 
 	i = 0;
-	if (to_find[i] == '\0')
-		return (str);
-	ltl = length(to_find);
-	while (str[i] && (i + ltl) <= len)
+	if ( little[i] == '\0')
+		return ( big);
+	ltl = length( little);
+	while (big[i] && (i + ltl) <= len)
 	{
-		if (ft_strncmp(&str[i], to_find, ltl) == 0)
+		if (ft_strncmp(& big[i],  little, ltl) == 0)
 		{
-			return (&str[i]);
+			return (& big[i]);
 		}
 		i++;
 	}
@@ -52,6 +40,6 @@ char	*ft_strnstr(char *str, char *to_find, size_t len)
 int	 main()
 {
 	char	str[] = "Bonjour Bonsoir Bslema BN";
-	char	to_find[] = "Bslema";
-	printf("%s", ft_strstr(str, to_find));
+	char	 little[] = "Bslema";
+	printf("%s", ft_strstr(str,  little));
 }*/
