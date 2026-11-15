@@ -12,9 +12,9 @@
 
 #include "libft.h"
 
-unsigned int	ft_lstsize(t_list *lst)
+int	ft_lstsize(t_list *lst)
 {
-	unsigned int	nodes;
+	int	nodes;
 
 	nodes = 0;
 	while(lst)
