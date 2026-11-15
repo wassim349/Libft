@@ -6,13 +6,13 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:46:17 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/12 19:54:44 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/15 19:01:33 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-size_t	ft_strlcat(char *dst,const char *src, size_t size)
+size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {
 	unsigned int	i;
 	unsigned int	dest_len;

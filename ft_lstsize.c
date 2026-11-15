@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstsize.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/12 21:45:16 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/12 21:45:18 by wgourmat         ###   ########lyon.fr   */
+/*   Updated: 2026/11/15 19:01:58 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@ int	ft_lstsize(t_list *lst)
 	int	nodes;
 
 	nodes = 0;
-	while(lst)
+	while (lst)
 	{
 		nodes++;
 		lst = lst->next;
