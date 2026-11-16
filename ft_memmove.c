@@ -6,11 +6,11 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 21:02:31 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/10 17:29:57 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/16 17:34:16 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
+#include "libft.h"
 
 void	*ft_memmove(void *dest, const void *src, size_t n)
 {

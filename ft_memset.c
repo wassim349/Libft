@@ -6,11 +6,11 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:10:29 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/10 15:51:40 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/16 17:34:55 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
+#include "libft.h"
 
 void	*ft_memset(void *s, int c, size_t n)
 {

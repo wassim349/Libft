@@ -6,11 +6,9 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/12 14:21:44 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/12 14:21:47 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/16 17:36:04 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include "libft.h"
 
 void	ft_striteri(char *s, void (*f)(unsigned int, char*))
 {

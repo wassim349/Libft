@@ -6,11 +6,11 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 18:05:07 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/10 16:34:56 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/16 17:34:06 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
+#include "libft.h"
 
 void	*ft_memcpy(void *dest, const void *src, size_t n)
 {

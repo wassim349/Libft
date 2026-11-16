@@ -6,11 +6,11 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 18:56:24 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/10 18:40:38 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/16 17:33:50 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
+#include "libft.h"
 
 int	ft_memcmp(const void *s1, const void *s2, size_t n)
 {

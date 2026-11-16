@@ -6,11 +6,11 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 10:57:40 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/10 15:48:46 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/16 17:37:14 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
+#include "libft.h"
 
 size_t	ft_strlen(const char *str)
 {

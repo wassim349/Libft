@@ -6,7 +6,7 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 15:30:50 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/12 19:58:11 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/16 17:30:13 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,6 @@
 # define LIBFT_H
 
 # include <stddef.h>
-# include <stdlib.h>
-# include <unistd.h>
-
 typedef struct s_list
 {
 	void			*content;

@@ -6,12 +6,11 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 17:37:38 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/12 14:24:08 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/16 17:37:48 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stddef.h>
 
 char	*ft_strtrim(char const *s1, char const *set)
 {

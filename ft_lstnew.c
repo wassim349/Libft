@@ -6,11 +6,12 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/12 19:56:48 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/12 20:17:40 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/16 17:32:51 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+#include <stdlib.h>
 
 t_list	*ft_lstnew(void *content)
 {
