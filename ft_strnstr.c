@@ -12,23 +12,19 @@
 
 #include "libft.h"
 
-int	ft_strncmp(const char *s1, const char *s2, size_t n);
-
 char	*ft_strnstr(const char *big, const char *little, size_t len)
 {
-	unsigned int	i;
-	unsigned int	ltl;
+	size_t	i;
+	size_t	ltl;
 
 	i = 0;
-	if ( little[i] == '\0')
+	if (little[i] == '\0')
 		return ((char *)big);
-	ltl = length( little);
+	ltl = ft_strlen(little);
 	while (big[i] && (i + ltl) <= len)
 	{
-		if (ft_strncmp(& big[i],  little, ltl) == 0)
-		{
+		if (ft_strncmp(&big[i], little, ltl) == 0)
 			return ((char *)&big[i]);
-		}
 		i++;
 	}
 	return (0);

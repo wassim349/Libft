@@ -10,11 +10,11 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-int	ft_atoi(char *str)
+int	ft_atoi(const char *str)
 {
 	int	i;
 	int	sign;
-	int	res;
+	long	res; // int min
 
 	sign = 1;
 	i = 0;
@@ -22,14 +22,18 @@ int	ft_atoi(char *str)
 	while (str[i] == 32 || str[i] == 12 || str[i] == 10
 		|| str[i] == 13 || str[i] == 9 || str[i] == 11)
 		i++;
-	if (str[i] == 45)
-        sign = sign * -1;
+	if (str[i] == '-' || str[i] == '+')
+	{
+		if (str[i] == '-')
+			sign = -1;
+		i++;
+	}
 	while (str[i] >= 48 && str[i] <= 57)
 	{
 		res = res * 10 + str[i] - 48;
 		i++;
 	}
-	return (res * sign);
+	return ((int)(res * sign));
 }
 /*#include <stdio.h>
 int	main()

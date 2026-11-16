@@ -10,30 +10,20 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-const char *ft_strrchr(const char *str, int s)
-{
-	int i;
+#include "libft.h"
 
-	i = 0;
-	while(str[i])
-		i++;
+char	*ft_strrchr(const char *str, int c)
+{
+	size_t	i;
+
+	i = ft_strlen(str);
 	while (i > 0)
 	{
-		if (str[i] == s)
-			return(&str[i]);
+		if (str[i] == (char)c)
+			return((char *)&str[i]);
 		i--;
 	}
-	if (s == '\0')
-		return (&str[i]);
+	if (str[0] == (char)c)
+		return ((char *)str);
 	return (0);
 }
-
-// #include <stdio.h>
-// int main(int ac, char **av)
-// {
-// 	// int c = 'c';
-// 	if (ac > 1)
-// 	{
-// 		printf("%s", ft_strrchr(av[1], 104));
-// 	}
-// }

@@ -23,8 +23,6 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	p = (unsigned char *)dest;
 	s = (const unsigned char *)src;
 	i = 0;
-	if (p == s)
-		return (dest);
 	if (p < s)
 	{
 		while (i < n)
@@ -32,14 +30,12 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 			p[i] = s[i];
 			i++;
 		}
+		return (dest);
 	}
-	else
-	{
-		while (n > 0)
-		{
-			n--;
-			p[n] = s[n];
-		}
+	while (n > 0)
+	{	
+		n--;
+		p[n] = s[n];
 	}
 	return (dest);
 }

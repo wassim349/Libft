@@ -13,7 +13,7 @@
 #include "libft.h"
 #include <stdlib.h>
 
-static void	free_all(char **tab, size_t nb)
+static int	free_all(char **tab, size_t nb)
 {
 	size_t	i;
 
@@ -23,7 +23,8 @@ static void	free_all(char **tab, size_t nb)
 		free(tab[i]);
 		i++;
 	}
-	free (tab);
+	free(tab);
+	return (0);
 }
 
 static size_t	count_words(char const *str, char c)
@@ -42,37 +43,42 @@ static size_t	count_words(char const *str, char c)
 	return (count);
 }
 
-char	**ft_split(char const *s, char c)
+static int	fill_tab(char **tab, char const *s, char c)
 {
 	size_t	i;
 	size_t	j;
-	char	**tab;
+	size_t	start;
 
-	if (!s)
-		return (NULL);
-	tab = malloc(sizeof(char *) * (count_words(s, c) + 1));
-	if (!tab)
-		return (NULL);
 	i = 0;
 	j = 0;
 	while (s[i])
 	{
 		if (s[i] != c)
 		{
-			size_t	start = i;
+			start = i;
 			while (s[i] && s[i] != c)
 				i++;
 			tab[j] = ft_substr(s, start, i - start);
 			if (!tab[j])
-			{
-				free_all(tab, j);
-				return (NULL);
-			}
+				return (free_all(tab, j));
 			j++;
 		}
 		else
 			i++;
 	}
 	tab[j] = NULL;
+	return (1);
+}
+
+char	**ft_split(char const *s, char c)
+{
+	char **tab;
+	if (!s)
+		return (NULL);
+	tab = malloc((count_words(s, c) + 1) * sizeof(char *));
+	if (!tab)
+		return (NULL);
+	if (!fill_tab(tab, s, c))
+		return (NULL);
 	return (tab);
 }
