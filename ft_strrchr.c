@@ -6,7 +6,7 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:57:24 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/12 19:55:52 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/16 16:20:02 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,12 +28,12 @@ const char *ft_strrchr(const char *str, int s)
 	return (0);
 }
 
-/*#include <stdio.h>
-int main(int ac, char **av)
-{
-	int c = 'c';
-	if (ac > 1)
-	{
-		printf("%s", ft_strrchr(av[1], c));
-	}
-}*/
+// #include <stdio.h>
+// int main(int ac, char **av)
+// {
+// 	// int c = 'c';
+// 	if (ac > 1)
+// 	{
+// 		printf("%s", ft_strrchr(av[1], 104));
+// 	}
+// }

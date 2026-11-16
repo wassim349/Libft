@@ -6,7 +6,7 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 18:15:19 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/12 14:37:46 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/16 16:19:27 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,7 +42,7 @@ static size_t	count_words(char const *str, char c)
 	return (count);
 }
 
-char **ft_split(char const *s, char c)
+char	**ft_split(char const *s, char c)
 {
 	size_t	i;
 	size_t	j;
@@ -50,7 +50,7 @@ char **ft_split(char const *s, char c)
 
 	if (!s)
 		return (NULL);
-	*tab = malloc(sizeof(char *) * (count_words(s, c) +1));
+	tab = malloc(sizeof(char *) * (count_words(s, c) + 1));
 	if (!tab)
 		return (NULL);
 	i = 0;
@@ -59,7 +59,7 @@ char **ft_split(char const *s, char c)
 	{
 		if (s[i] != c)
 		{
-			size_t start = i;
+			size_t	start = i;
 			while (s[i] && s[i] != c)
 				i++;
 			tab[j] = ft_substr(s, start, i - start);

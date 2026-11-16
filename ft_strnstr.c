@@ -6,7 +6,7 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:58:14 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/13 17:03:02 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/16 16:22:24 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,13 +22,13 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 
 	i = 0;
 	if ( little[i] == '\0')
-		return ( big);
+		return ((char *)big);
 	ltl = length( little);
 	while (big[i] && (i + ltl) <= len)
 	{
 		if (ft_strncmp(& big[i],  little, ltl) == 0)
 		{
-			return (& big[i]);
+			return ((char *)&big[i]);
 		}
 		i++;
 	}
