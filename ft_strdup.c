@@ -15,9 +15,9 @@
 
 char	*ft_strdup(const char *src)
 {
-	int		len;
+	size_t	len;
 	char	*str;
-	int		i;
+	size_t	i;
 
 	i = 0;
 	len = ft_strlen(src);
