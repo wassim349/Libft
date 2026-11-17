@@ -14,34 +14,5 @@
 
 void	ft_bzero(void *s, size_t n)
 {
-	size_t	i;
-
-	i = 0;
-	while (i < n)
-	{
-		*((unsigned char *)s + i) = 0;
-		i++;
-	}
+	ft_memset(s, 0, n);	
 }
-
-/*#include <strings.h>
-#include <stdio.h>
-
-void	ft_bzero(void *s, size_t n);
-
-int	main(void)
-{
-	char a[10] = "salut";
-	char b[10] = "salut";
-	int	i;
-
-	bzero(a, 3);
-	ft_bzero(b, 3);
-	i = 0;
-	while (i < 10)
-	{
-		printf("%d %d\n", a[i], b[i]);
-		i++;
-	}
-	return (0);
-}*/
