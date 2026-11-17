@@ -6,7 +6,7 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 10:29:03 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/10 16:25:51 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/17 18:07:48 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,10 +16,3 @@ int	ft_isalpha(int c)
 		return (1);
 	return (0);
 }
-
-/*int	main()
-{
-	char	str[] = "fHGvddHV6Y";
-	__builtin_printf("%d", ft_isalpha(str));
-	return (0);
-}*/

@@ -6,7 +6,7 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 18:05:07 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/16 17:34:06 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/17 18:08:09 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,19 +30,3 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 	}
 	return (dest);
 }
-
-/*#include <stdio.h>
-
-void	*ft_memcpy(void *dest, const void *src, size_t n);
-
-int	main(void)
-{
-	char	src[6] = "salut";
-	char	a[6] = "??????";
-	char	b[6] = "??????";
-
-	memcpy(a, src, 3);
-	ft_memcpy(b, src, 3);
-	printf("%s\n%s\n", a, b);
-	return (0);
-}*/

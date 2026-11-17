@@ -6,7 +6,7 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:58:14 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/16 17:37:41 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/17 18:06:50 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,12 +29,3 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 	}
 	return (0);
 }
-
-/*#include <stdio.h>
-#include <string.h>
-int	 main()
-{
-	char	str[] = "Bonjour Bonsoir Bslema BN";
-	char	 little[] = "Bslema";
-	printf("%s", ft_strstr(str,  little));
-}*/

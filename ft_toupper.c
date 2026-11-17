@@ -6,7 +6,7 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:50:08 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/10 15:46:21 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/17 18:08:48 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,10 +18,3 @@ int	ft_toupper(int c)
 	}
 	return (c);
 }
-
-/*int   main()
-{
-        char    str[] = "hbhbeBJFB23";
-        __builtin_printf("%s", ft_strupcase(str));
-        return (0);
-}*/

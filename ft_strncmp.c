@@ -6,7 +6,7 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:44:58 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/16 17:37:35 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/17 18:08:41 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,20 +27,3 @@ int	ft_strncmp(const char *s1, const char *s2, size_t n)
 	}
 	return ((unsigned char)s1[i] - (unsigned char)s2[i]);
 }
-
-/*#include <string.h>
-#include <stdio.h>
-int	main()
-{
-	unsigned int	n = 10;
-	char	s1[] = "Salut";
-	char	s2[] = "Salut";
-	if (ft_strncmp(s1, s2, n) == 0)
-	{
-		printf("%s", "C carre");
-	}
-	else
-	{
-		printf("%s", "nn ffro");
-	}
-}*/

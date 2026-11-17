@@ -6,14 +6,12 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:43:02 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/12 14:34:41 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/17 18:40:43 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdlib.h>
 #include "libft.h"
-
-size_t	ft_strlen(const char *str);
 
 char	*ft_strdup(const char *src)
 {
@@ -34,10 +32,3 @@ char	*ft_strdup(const char *src)
 	str[i] = '\0';
 	return (str);
 }
-
-/*#include <stdio.h>
-int	main()
-{
-	char	src[] = "gros caca pipi";
-	printf("%s", ft_strdup(src));
-}*/

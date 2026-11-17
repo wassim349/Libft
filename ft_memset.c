@@ -6,7 +6,7 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:10:29 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/16 17:34:55 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/17 18:08:13 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,15 +26,3 @@ void	*ft_memset(void *s, int c, size_t n)
 	}
 	return (s);
 }
-
-/*
-int	main(void)
-{
-	char a[20] = "salutlesgens";
-	char b[20] = "salutlesgens";
-
-	memset(a, 'x', 5);
-	ft_memset(b, 'x', 5);
-	printf("%s\n%s\n", a, b);
-	return (0);
-}*/

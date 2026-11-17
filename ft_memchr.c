@@ -6,7 +6,7 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 18:14:29 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/16 17:33:32 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/17 18:08:06 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,16 +29,3 @@ void	*ft_memchr(const void *s, int c, size_t n)
 	}
 	return (0);
 }
-// #include <string.h>
-// #include <stdio.h>
-
-// void	*ft_memchr(const void *s, int c, size_t n);
-
-// int	main(void)
-// {
-// 	char	str[] = "salut";
-
-// 	printf("%p\n%p\n", memchr(str, 'l', 5), ft_memchr(str, 'l', 5));
-// 	printf("%p\n%p\n", memchr(str, 'z', 5), ft_memchr(str, 'z', 5));
-// 	return (0);
-// }

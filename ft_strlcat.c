@@ -6,7 +6,7 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:46:17 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/17 15:17:17 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/17 18:04:38 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	i = 0;
 	dest_len = 0;
 	src_len = 0;
-	while (dst[dest_len] != '\0' && dest_len < size)
+	while (dest_len < size && dst[dest_len] != '\0')
 	{
 		dest_len++;
 	}
