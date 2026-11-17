@@ -6,7 +6,7 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 21:02:31 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/16 17:34:16 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/17 14:29:51 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,7 +33,7 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 		return (dest);
 	}
 	while (n > 0)
-	{	
+	{
 		n--;
 		p[n] = s[n];
 	}

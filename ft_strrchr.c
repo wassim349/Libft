@@ -6,7 +6,7 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:57:24 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/16 16:20:02 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/17 14:30:12 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ char	*ft_strrchr(const char *str, int c)
 	while (i > 0)
 	{
 		if (str[i] == (char)c)
-			return((char *)&str[i]);
+			return ((char *)&str[i]);
 		i--;
 	}
 	if (str[0] == (char)c)

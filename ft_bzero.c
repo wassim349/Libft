@@ -6,7 +6,7 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 17:27:04 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/16 17:30:26 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/17 14:29:33 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,5 +14,5 @@
 
 void	ft_bzero(void *s, size_t n)
 {
-	ft_memset(s, 0, n);	
+	ft_memset(s, 0, n);
 }

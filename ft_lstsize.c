@@ -6,15 +6,15 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/12 21:45:16 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/15 19:01:58 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/17 14:37:12 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	ft_lstsize(t_list *lst)
+unsigned int	ft_lstsize(t_list *lst)
 {
-	int	nodes;
+	unsigned int	nodes;
 
 	nodes = 0;
 	while (lst)

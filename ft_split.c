@@ -6,7 +6,7 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 18:15:19 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/16 16:19:27 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/17 14:31:00 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -72,7 +72,8 @@ static int	fill_tab(char **tab, char const *s, char c)
 
 char	**ft_split(char const *s, char c)
 {
-	char **tab;
+	char	**tab;
+
 	if (!s)
 		return (NULL);
 	tab = malloc((count_words(s, c) + 1) * sizeof(char *));

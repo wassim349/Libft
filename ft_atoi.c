@@ -6,15 +6,15 @@
 /*   By: wgourmat <wgourmat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:00:37 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/11/03 11:07:09 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/11/17 14:30:36 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 int	ft_atoi(const char *str)
 {
-	int	i;
-	int	sign;
-	long	res; // int min
+	int		i;
+	int		sign;
+	long	res;
 
 	sign = 1;
 	i = 0;
@@ -35,28 +35,3 @@ int	ft_atoi(const char *str)
 	}
 	return ((int)(res * sign));
 }
-/*#include <stdio.h>
-int	main()
-{
-	
-	char	str[] = "   +--1512ij12";
-	printf("%d", ft_atoi(str));
-}*/
-/*#include <stdlib.h>
-#include <stdio.h>
- 
-int main(void)
-{
-    int i;
-    char *s;
- 
-    s = " -9885";
-    i = atoi(s);      i = -9885 
- 
-    printf("i = %d\n",i);
-}
- 
-*******************  Output should be similar to:  ***************
- 
-i = -9885
-*/
